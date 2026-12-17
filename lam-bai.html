@@ -211,4 +211,4 @@ const old=AVS.filter(un).length;S.h.push({d:new Date().toLocaleDateString("vi-VN
 $("res").hidden=false;$("res").innerHTML=`<div class="big">${s10.toFixed(1)}/10</div><p>Phần I: ${c1}/${f1.length} câu đúng · Phần II: ${s2.toFixed(2)}/${f2.length} điểm (Phần II chấm theo số ý đúng: 1/2/3/4 ý → 0,1/0,25/0,5/1)</p>${arr.map(([l,r])=>`<div class="row"><span style="width:60px">${LN[l]}</span><div class="pb" style="flex:1"><i style="width:${r*100}%"></i></div><b>${Math.round(r*100)}%</b></div>`).join("")}${wk&&wk[1]<1?`<p>🎯 <b>Gợi ý lộ trình:</b> bạn nên ôn lại <b>${LN[wk[0]]}</b> trước.</p><button class="pri" data-ls="${wk[0]}">Ôn ${LN[wk[0]]} ngay</button>`:"<p>🎉 Tuyệt vời, bạn nắm chắc phần đã làm!</p>"}${nw?`<p>🎁 <b>Phần quà:</b> bạn vừa mở khóa ảnh đại diện mới ở trang chủ!</p>`:""}<p class="mu">Bấm số câu ở bảng trên để xem lại đáp án.</p>`;show();$("res").scrollIntoView()};
 F=0;$("home").hidden=true;$("quiz").hidden=false;setP(1);
 show();
-</script></body></html> bn code ik
+</script></body></html>
